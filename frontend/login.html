@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quiz Generator — Login</title>
+<link rel="stylesheet" href="login-styles.css" />
+</head>
+<body>
+  <div class="bg-particles" id="particles"></div>
+
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <div class="brand">
+        <div class="brand-logo">Q</div>
+        <h1>Quiz Generator</h1>
+        <p class="tagline">Turn any text into a quiz, instantly.</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="login">Login</button>
+        <button class="tab-btn" data-tab="register">Register</button>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <form id="login-form" class="auth-form active">
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="submit-btn">
+          <span>Login</span>
+        </button>
+        <p class="hint">New here? Use sample content or register above.</p>
+      </form>
+
+      <!-- REGISTER FORM -->
+      <form id="register-form" class="auth-form">
+        <div class="field">
+          <label for="register-username">Username</label>
+          <input type="text" id="register-username" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="register-email">Email</label>
+          <input type="email" id="register-email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="register-password">Password</label>
+          <input type="password" id="register-password" placeholder="At least 6 characters" required />
+        </div>
+        <button type="submit" class="submit-btn">
+          <span>Create Account</span>
+        </button>
+      </form>
+
+      <div id="message-box" class="message-box"></div>
+
+      <div class="divider"><span>or</span></div>
+      <button id="guest-btn" class="guest-btn">Continue with Sample Content</button>
+    </div>
+  </div>
+
+  <script src="login-script.js"></script>
+</body>
+</html>
